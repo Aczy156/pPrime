@@ -1,10 +1,17 @@
-# pPreProc
+# pPrime (pPreProc)
 
 [![CI](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml/badge.svg)](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml)
 [![Documentation](https://readthedocs.org/projects/ppreproc/badge/?version=latest)](https://ppreproc.readthedocs.io/en/latest/)
 
-pPreProc is a Windows application for mass-spectrometry data preprocessing.
-Its indexed PFB/PFC interface supports fast downstream spectrum access.
+**pPrime** is a Windows application for data-dependent acquisition (DDA)
+mass-spectrometry preprocessing, integrating instrument-aware spectrum
+restructuring, complementary precursor detection, and indexed PFB/PFC spectrum
+access.
+
+> **Naming note:** For backward compatibility with existing pFind and PFB/PFC
+> integrations, the standalone Windows release (`pPreProc 2.5.2`), GitHub
+> repository, documentation URLs, and public reader packages (`ppreproc_pfb`,
+> `ppreproc`, `ppreproc-pfb`) retain the `pPreProc` name.
 
 [Download](https://github.com/crf-pfind/pPreProc/releases) ·
 [Documentation](https://ppreproc.readthedocs.io/en/latest/) ·
@@ -14,7 +21,8 @@ Its indexed PFB/PFC interface supports fast downstream spectrum access.
 
 ## Download
 
-Download `pPreProc-<version>-windows-x64.zip` and its checksum from
+The standalone **pPrime** Windows application is distributed as
+`pPreProc-<version>-windows-x64.zip` (with SHA-256 checksum) from
 [GitHub Releases](https://github.com/crf-pfind/pPreProc/releases). The
 automatically generated source archives are not runnable application packages.
 Installation and command examples are in the
@@ -30,8 +38,12 @@ application:
 - [PFB/PFC format specification](interfaces/pfb-pfc/)
 - [English and Chinese documentation](docs/)
 
-The proprietary application source and vendor SDK source are not included.
-The supported application, SDK, and format combinations are listed in the
+The proprietary application executables (`pXtract3` and `pParse2+`) and vendor
+SDK source are not included; they run as Windows command-line/desktop binaries
+and are not exposed as callable software libraries. External workflows can
+invoke the Windows application and integrate its outputs through MGF/PF2 exports
+or the open-source, cross-platform Python and C++17 PFB/PFC readers. The
+supported application, SDK, and format combinations are listed in the
 [compatibility reference](https://ppreproc.readthedocs.io/en/latest/reference/compatibility.html).
 
 ## Python SDK

@@ -7,9 +7,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "sdk" / "python" / "src"))
 
-project = "pPreProc"
-author = "pPreProc developers"
-copyright = "2026, pPreProc developers"
+project = "pPrime (pPreProc)"
+author = "pPrime / pPreProc developers"
+copyright = "2026, pPrime / pPreProc developers"
 release = package_version("ppreproc-pfb")
 version = release
 language = "zh_CN"
@@ -27,7 +27,7 @@ napoleon_google_docstring = True
 root_doc = "index"
 exclude_patterns = ["_build"]
 html_theme = "sphinx_rtd_theme"
-html_title = "pPreProc 文档"
+html_title = "pPrime (pPreProc) 文档"
 html_theme_options = {
     "collapse_navigation": False,
     "navigation_depth": 4,

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use the pPreProc PFB/PFC SDK or format specification, please cite this software."
+message: "If you use pPrime (distributed as pPreProc) or its PFB/PFC SDK and format specification, please cite this software."
 type: software
-title: "pPreProc PFB/PFC SDK"
+title: "pPrime (pPreProc) PFB/PFC SDK"
 version: 1.0.0
 date-released: 2026-08-21
 license: BSD-3-Clause
@@ -20,11 +20,13 @@ authors:
     given-names: Hao
     email: chihao@ict.ac.cn
 abstract: >-
-  The pPreProc PFB/PFC SDK provides Python and C++ reference readers for
-  indexed access to PFB/PFC mass-spectrometry data.
+  pPrime (distributed through the pPreProc repository and Windows release for
+  backward compatibility) provides DDA mass-spectrometry preprocessing together
+  with Python and C++ reference readers for indexed PFB/PFC spectrum access.
 keywords:
   - proteomics
   - mass spectrometry
   - preprocessing
+  - pPrime
   - PFB
   - PFC
