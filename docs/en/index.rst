@@ -1,14 +1,11 @@
-===============================
-pPrime (pPreProc) documentation
-===============================
+====================
+pPrime documentation
+====================
 
 **pPrime** is a Windows mass-spectrometry preprocessing application for
 data-dependent acquisition (DDA) proteomics with an indexed PFB/PFC interface
-for fast downstream spectrum access. For backward compatibility with existing
-pFind and PFB/PFC integrations, the repository, Windows release
-(``pPreProc 2.5.2``), and public reader packages retain the ``pPreProc`` name.
-This site documents the application workflow, public SDKs, and file-format
-contract.
+for fast downstream spectrum access. This site documents the application
+workflow, public SDKs, and file-format contract.
 
 The application is distributed as a closed-source Windows binary. The public
 repository contains the PFB/PFC specification, open-source cross-platform

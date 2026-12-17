@@ -1,4 +1,4 @@
-# pPrime (pPreProc)
+# pPrime
 
 [![CI](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml/badge.svg)](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml)
 [![Documentation](https://readthedocs.org/projects/ppreproc/badge/?version=latest)](https://ppreproc.readthedocs.io/en/latest/)
@@ -8,11 +8,6 @@ mass-spectrometry preprocessing, integrating instrument-aware spectrum
 restructuring, complementary precursor detection, and indexed PFB/PFC spectrum
 access.
 
-> **Naming note:** For backward compatibility with existing pFind and PFB/PFC
-> integrations, the standalone Windows release (`pPreProc 2.5.2`), GitHub
-> repository, documentation URLs, and public reader packages (`ppreproc_pfb`,
-> `ppreproc`, `ppreproc-pfb`) retain the `pPreProc` name.
-
 [Download](https://github.com/crf-pfind/pPreProc/releases) ·
 [Documentation](https://ppreproc.readthedocs.io/en/latest/) ·
 [中文文档](https://ppreproc.readthedocs.io/zh-cn/latest/) ·
@@ -21,8 +16,8 @@ access.
 
 ## Download
 
-The standalone **pPrime** Windows application is distributed as
-`pPreProc-<version>-windows-x64.zip` (with SHA-256 checksum) from
+Download the standalone **pPrime** Windows release archive
+(`pPreProc-<version>-windows-x64.zip`) and its SHA-256 checksum from
 [GitHub Releases](https://github.com/crf-pfind/pPreProc/releases). The
 automatically generated source archives are not runnable application packages.
 Installation and command examples are in the
