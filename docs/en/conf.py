@@ -35,8 +35,8 @@ html_theme_options = {
 }
 html_context = {
     "display_github": True,
-    "github_user": "crf-pfind",
-    "github_repo": "pPreProc",
+    "github_user": "Aczy156",
+    "github_repo": "pPrime",
     "github_version": "main",
     "conf_py_path": "/docs/en/",
 }

@@ -52,7 +52,7 @@ or vendor SDK source.
 Links
 =====
 
-* `GitHub repository <https://github.com/crf-pfind/pPreProc>`_
-* `Application releases <https://github.com/crf-pfind/pPreProc/releases>`_
-* `Issue tracker <https://github.com/crf-pfind/pPreProc/issues>`_
-* `Discussions <https://github.com/crf-pfind/pPreProc/discussions>`_
+* `GitHub repository <https://github.com/Aczy156/pPrime>`_
+* `Application releases <https://github.com/Aczy156/pPrime/releases>`_
+* `Issue tracker <https://github.com/Aczy156/pPrime/issues>`_
+* `Discussions <https://github.com/Aczy156/pPrime/discussions>`_

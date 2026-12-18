@@ -6,7 +6,7 @@ Windows application
 ===================
 
 Open the GitHub `Releases page
-<https://github.com/crf-pfind/pPreProc/releases>`_ and download
+<https://github.com/Aczy156/pPrime/releases>`_ and download
 ``pPreProc-<version>-windows-x64.zip`` together with its ``.sha256`` file.
 The automatically generated ``Source code`` archives are not application
 packages.
@@ -37,8 +37,8 @@ macOS and has no third-party runtime dependencies.
 
 .. code-block:: console
 
-   git clone https://github.com/crf-pfind/pPreProc.git
-   cd pPreProc
+   git clone https://github.com/Aczy156/pPrime.git
+   cd pPrime
    python -m pip install .
 
 Confirm the installation:

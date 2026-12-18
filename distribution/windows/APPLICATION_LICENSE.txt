@@ -57,13 +57,13 @@ which regulatory approval is required.
 
 Publications using pPreProc should cite the software and associated article.
 Citation information is maintained at
-https://github.com/crf-pfind/pPreProc.
+https://github.com/Aczy156/pPrime.
 
 8. Updates and support
 
 No update, maintenance, or support obligation is created by this agreement.
 Support, when available, is described at
-https://github.com/crf-pfind/pPreProc#support-and-licensing.
+https://github.com/Aczy156/pPrime#support-and-licensing.
 
 9. Disclaimer
 

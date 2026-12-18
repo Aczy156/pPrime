@@ -63,4 +63,4 @@ PFC 是 UTF-8 制表符分隔文本，包含一个表头和每张谱图一行数
 ========
 
 包含验证要求和字段单位的完整规范位于
-`interfaces/pfb-pfc/v1/specification.md <https://github.com/crf-pfind/pPreProc/blob/main/interfaces/pfb-pfc/v1/specification.md>`_。
+`interfaces/pfb-pfc/v1/specification.md <https://github.com/Aczy156/pPrime/blob/main/interfaces/pfb-pfc/v1/specification.md>`_。

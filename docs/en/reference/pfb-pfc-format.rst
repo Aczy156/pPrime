@@ -66,4 +66,4 @@ Normative specification
 
 The complete normative contract, including validation requirements and field
 units, is maintained in
-`interfaces/pfb-pfc/v1/specification.md <https://github.com/crf-pfind/pPreProc/blob/main/interfaces/pfb-pfc/v1/specification.md>`_.
+`interfaces/pfb-pfc/v1/specification.md <https://github.com/Aczy156/pPrime/blob/main/interfaces/pfb-pfc/v1/specification.md>`_.

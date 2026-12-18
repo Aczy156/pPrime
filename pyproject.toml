@@ -26,11 +26,11 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/crf-pfind/pPreProc"
-Repository = "https://github.com/crf-pfind/pPreProc"
+Homepage = "https://github.com/Aczy156/pPrime"
+Repository = "https://github.com/Aczy156/pPrime"
 Documentation = "https://ppreproc.readthedocs.io/en/latest/"
-Issues = "https://github.com/crf-pfind/pPreProc/issues"
-Releases = "https://github.com/crf-pfind/pPreProc/releases"
+Issues = "https://github.com/Aczy156/pPrime/issues"
+Releases = "https://github.com/Aczy156/pPrime/releases"
 
 [project.scripts]
 ppreproc-pfb = "ppreproc_pfb.cli:main"

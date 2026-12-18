@@ -4,11 +4,11 @@ Project support
 
 Use the channel that matches the request:
 
-* reproducible defects: `GitHub Issues <https://github.com/crf-pfind/pPreProc/issues>`_;
+* reproducible defects: `GitHub Issues <https://github.com/Aczy156/pPrime/issues>`_;
 * usage questions, integration help, and proposals:
-  `GitHub Discussions <https://github.com/crf-pfind/pPreProc/discussions>`_;
+  `GitHub Discussions <https://github.com/Aczy156/pPrime/discussions>`_;
 * security vulnerabilities: follow the repository
-  `security policy <https://github.com/crf-pfind/pPreProc/security/policy>`_.
+  `security policy <https://github.com/Aczy156/pPrime/security/policy>`_.
 
 A useful defect report includes the application and SDK versions, operating
 system and architecture, installation method, input format, instrument or

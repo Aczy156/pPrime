@@ -1,6 +1,6 @@
 # pPrime
 
-[![CI](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml/badge.svg)](https://github.com/crf-pfind/pPreProc/actions/workflows/ci.yml)
+[![CI](https://github.com/Aczy156/pPrime/actions/workflows/ci.yml/badge.svg)](https://github.com/Aczy156/pPrime/actions/workflows/ci.yml)
 [![Documentation](https://readthedocs.org/projects/ppreproc/badge/?version=latest)](https://ppreproc.readthedocs.io/en/latest/)
 
 **pPrime** is a Windows application for data-dependent acquisition (DDA)
@@ -8,17 +8,17 @@ mass-spectrometry preprocessing, integrating instrument-aware spectrum
 restructuring, complementary precursor detection, and indexed PFB/PFC spectrum
 access.
 
-[Download](https://github.com/crf-pfind/pPreProc/releases) ·
+[Download](https://github.com/Aczy156/pPrime/releases) ·
 [Documentation](https://ppreproc.readthedocs.io/en/latest/) ·
 [中文文档](https://ppreproc.readthedocs.io/zh-cn/latest/) ·
-[Issues](https://github.com/crf-pfind/pPreProc/issues) ·
-[Discussions](https://github.com/crf-pfind/pPreProc/discussions)
+[Issues](https://github.com/Aczy156/pPrime/issues) ·
+[Discussions](https://github.com/Aczy156/pPrime/discussions)
 
 ## Download
 
 Download the standalone **pPrime** Windows release archive
 (`pPreProc-<version>-windows-x64.zip`) and its SHA-256 checksum from
-[GitHub Releases](https://github.com/crf-pfind/pPreProc/releases). The
+[GitHub Releases](https://github.com/Aczy156/pPrime/releases). The
 automatically generated source archives are not runnable application packages.
 Installation and command examples are in the
 [documentation](https://ppreproc.readthedocs.io/en/latest/getting-started/installation.html).
@@ -44,8 +44,8 @@ supported application, SDK, and format combinations are listed in the
 ## Python SDK
 
 ```console
-git clone https://github.com/crf-pfind/pPreProc.git
-cd pPreProc
+git clone https://github.com/Aczy156/pPrime.git
+cd pPrime
 python -m pip install .
 ppreproc-pfb validate sdk/python/tests/fixtures/minimal.pfb --full
 ```
@@ -63,8 +63,8 @@ references for the complete public API.
 
 ## Support and license
 
-- Report reproducible defects through [GitHub Issues](https://github.com/crf-pfind/pPreProc/issues).
-- Use [GitHub Discussions](https://github.com/crf-pfind/pPreProc/discussions) for questions and proposals.
+- Report reproducible defects through [GitHub Issues](https://github.com/Aczy156/pPrime/issues).
+- Use [GitHub Discussions](https://github.com/Aczy156/pPrime/discussions) for questions and proposals.
 - Report vulnerabilities according to the [security policy](.github/SECURITY.md).
 - Public contributions follow the [contribution guide](.github/CONTRIBUTING.md).
 

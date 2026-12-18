@@ -13,7 +13,7 @@ For command-line options:
    .\pPreProc.cmd --help
 
 Documentation: https://ppreproc.readthedocs.io/
-Issues: https://github.com/crf-pfind/pPreProc/issues
+Issues: https://github.com/Aczy156/pPrime/issues
 
 The bin directory contains the files required by the application.
 

@@ -5,7 +5,7 @@
 Windows 应用程序
 ================
 
-打开 GitHub `Releases 页面 <https://github.com/crf-pfind/pPreProc/releases>`_，
+打开 GitHub `Releases 页面 <https://github.com/Aczy156/pPrime/releases>`_，
 下载 ``pPreProc-<版本号>-windows-x64.zip`` 及对应的 ``.sha256`` 文件。
 GitHub 自动生成的 ``Source code`` 压缩包不是可运行的软件包。
 
@@ -34,8 +34,8 @@ Python 参考 SDK 支持 Windows、Linux 和 macOS 上的 Python 3.9 及以上�
 
 .. code-block:: console
 
-   git clone https://github.com/crf-pfind/pPreProc.git
-   cd pPreProc
+   git clone https://github.com/Aczy156/pPrime.git
+   cd pPrime
    python -m pip install .
 
 确认安装：

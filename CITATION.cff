@@ -5,8 +5,8 @@ title: "pPrime PFB/PFC SDK"
 version: 1.0.0
 date-released: 2026-08-21
 license: BSD-3-Clause
-repository-code: "https://github.com/crf-pfind/pPreProc"
-url: "https://github.com/crf-pfind/pPreProc"
+repository-code: "https://github.com/Aczy156/pPrime"
+url: "https://github.com/Aczy156/pPrime"
 authors:
   - family-names: Chen
     given-names: Ranfei

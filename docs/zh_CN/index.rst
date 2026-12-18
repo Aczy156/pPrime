@@ -49,7 +49,7 @@ pPrime 文档
 相关链接
 ========
 
-* `GitHub 仓库 <https://github.com/crf-pfind/pPreProc>`_
-* `应用程序发布页 <https://github.com/crf-pfind/pPreProc/releases>`_
-* `问题跟踪 <https://github.com/crf-pfind/pPreProc/issues>`_
-* `讨论区 <https://github.com/crf-pfind/pPreProc/discussions>`_
+* `GitHub 仓库 <https://github.com/Aczy156/pPrime>`_
+* `应用程序发布页 <https://github.com/Aczy156/pPrime/releases>`_
+* `问题跟踪 <https://github.com/Aczy156/pPrime/issues>`_
+* `讨论区 <https://github.com/Aczy156/pPrime/discussions>`_
